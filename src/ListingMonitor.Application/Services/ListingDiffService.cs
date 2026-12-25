@@ -87,6 +87,9 @@ public class ListingDiffService
                     Title = dto.Title?.Length > 1000 ? dto.Title.Substring(0, 997) + "..." : dto.Title ?? "Başlıksız",
                     Company = dto.Company?.Length > 200 ? dto.Company.Substring(0, 197) + "..." : dto.Company,
                     Url = dto.Url ?? "#",
+                    City = string.IsNullOrWhiteSpace(dto.City) ? null : dto.City,
+                    Price = dto.Price,
+                    CreatedAtOnSite = dto.CreatedAtOnSite,
                     ExternalId = dto.ExternalId ?? "",
                     FirstSeenAt = DateTime.UtcNow,
                     IsActive = true

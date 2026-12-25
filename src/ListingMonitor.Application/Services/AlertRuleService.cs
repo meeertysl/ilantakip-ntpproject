@@ -98,7 +98,7 @@ public class AlertRuleService
         // Şehir kontrolü
         if (!string.IsNullOrEmpty(rule.City) && !string.IsNullOrEmpty(listing.City))
         {
-            if (!listing.City.Contains(rule.City, StringComparison.OrdinalIgnoreCase))
+            if (!Normalize(listing.City).Contains(Normalize(rule.City)))
             {
                 return false;
             }
@@ -108,9 +108,9 @@ public class AlertRuleService
         if (!string.IsNullOrEmpty(rule.Keywords))
         {
             var keywords = rule.Keywords.Split(',', StringSplitOptions.RemoveEmptyEntries)
-                .Select(k => k.Trim().ToLowerInvariant());
+                .Select(k => Normalize(k.Trim()));
 
-            var titleLower = listing.Title.ToLowerInvariant();
+            var titleLower = Normalize(listing.Title);
 
             var hasMatch = keywords.Any(keyword => titleLower.Contains(keyword));
             if (!hasMatch)
@@ -121,4 +121,8 @@ public class AlertRuleService
 
         return true;
     }
+
+    // Türkçe İ/I/ı/i farklarını yok sayarak karşılaştırma için metni normalleştirir
+    private static string Normalize(string text) =>
+        text.Replace('İ', 'i').Replace('I', 'i').Replace('ı', 'i').ToLowerInvariant();
 }
