@@ -678,6 +678,6 @@ public class ModernScrapingService : ISiteScraper, IDisposable
 
 <div align="center">
 
-**Mimari sorular için [GitHub Issues](https://github.com/gokiceynn/NTPProject/issues) kullanın 🏗️**
+**Mimari sorular için [GitHub Issues](https://github.com/meeertysl/ilantakip-ntpproject/issues) kullanın 🏗️**
 
 </div>

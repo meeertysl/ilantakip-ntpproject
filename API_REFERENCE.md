@@ -1215,6 +1215,6 @@ var window = new SiteEditWindow(site, async (saved) =>
 
 <div align="center">
 
-**API soruları için [GitHub Issues](https://github.com/gokiceynn/NTPProject/issues) kullanın 📚**
+**API soruları için [GitHub Issues](https://github.com/meeertysl/ilantakip-ntpproject/issues) kullanın 📚**
 
 </div>

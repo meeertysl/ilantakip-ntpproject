@@ -560,8 +560,8 @@ developer                   → Çok geniş sonuç
 
 ## 📞 Yardım
 
-- **GitHub**: [github.com/gokiceynn/NTPProject](https://github.com/gokiceynn/NTPProject)
-- **GitHub Issues:** [Bug raporları ve özellik istekleri](https://github.com/gokiceynn/NTPProject/issues)
+- **GitHub**: [github.com/meeertysl/ilantakip-ntpproject](https://github.com/meeertysl/ilantakip-ntpproject)
+- **GitHub Issues:** [Bug raporları ve özellik istekleri](https://github.com/meeertysl/ilantakip-ntpproject/issues)
 - **Dokümantasyon:** README.md, SITE_EKLEME_REHBERI.md
 - **Log Takibi:** Terminal çıktısını kontrol edin
 

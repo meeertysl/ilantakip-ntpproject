@@ -663,7 +663,7 @@ dotnet run --project src/ListingMonitor.UI
 Sorun yaşarsanız:
 1. Bu rehberi tekrar okuyun
 2. F12 ile DOM yapısını inceleyin
-3. [GitHub Issues](https://github.com/gokiceynn/NTPProject/issues)'da soru sorun
+3. [GitHub Issues](https://github.com/meeertysl/ilantakip-ntpproject/issues)'da soru sorun
 
 ---
 

@@ -151,7 +151,7 @@
 
 ```bash
 # 1. Repoyu klonla
-git clone https://github.com/gokiceynn/NTPProject.git
+git clone https://github.com/meeertysl/ilantakip-ntpproject.git
 cd NTPProject
 
 # 2. Bağımlılıkları yükle
@@ -851,7 +851,9 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 
 ## 📞 İletişim
 
-- **GitHub**: [github.com/gokiceynn/NTPProject](https://github.com/gokiceynn/NTPProject)
+- **Geliştirici**: İsmet Mert UYSAL
+- **GitHub**: [github.com/meeertysl/ilantakip-ntpproject](https://github.com/meeertysl/ilantakip-ntpproject)
+- **Proje Raporu**: [PDF](Rapor/IlanTakip_Proje_Raporu.pdf) · [Word](Rapor/IlanTakip_Proje_Raporu.docx)
 - **GitHub Issues**: Bug raporları ve özellik istekleri için
 
 ---
@@ -860,6 +862,6 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 
 **⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!**
 
-Made with ❤️ using .NET and Avalonia
+Made with ❤️ by İsmet Mert UYSAL using .NET, WinForms and DevExpress
 
 </div>

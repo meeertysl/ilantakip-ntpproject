@@ -564,6 +564,6 @@ public class ParserConfigValidator
 
 <div align="center">
 
-**Teknik sorular için [GitHub Issues](https://github.com/gokiceynn/NTPProject/issues) kullanın 🔧**
+**Teknik sorular için [GitHub Issues](https://github.com/meeertysl/ilantakip-ntpproject/issues) kullanın 🔧**
 
 </div>

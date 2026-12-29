@@ -226,6 +226,6 @@ Tam özellikli ilk sürüm yayınlandı.
 
 <div align="center">
 
-**Değişiklik önerileri için [GitHub Issues](https://github.com/gokiceynn/NTPProject/issues) kullanın 📝**
+**Değişiklik önerileri için [GitHub Issues](https://github.com/meeertysl/ilantakip-ntpproject/issues) kullanın 📝**
 
 </div>
