@@ -32,6 +32,7 @@ public static class AppBootstrapper
             .Options;
         var context = new AppDbContext(options);
         context.Database.EnsureCreated();
+        await DefaultSiteSeeder.SeedAsync(context);
         services.AddSingleton(context);
 
         var httpClient = new HttpClient();
