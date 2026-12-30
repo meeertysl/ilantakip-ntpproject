@@ -120,8 +120,13 @@ public class SiteService
             
             // DTO'ları Listing entity'lerine dönüştür ve kaydet
             var newListings = new List<Listing>();
+            var seenIds = new HashSet<string>();
             foreach (var dto in scrapedListings)
             {
+                // Boş kimlikli ilanı ve aynı taramada tekrar eden ilanı atla (benzersiz indeks ihlali olmasın)
+                if (string.IsNullOrWhiteSpace(dto.ExternalId) || !seenIds.Add(dto.ExternalId))
+                    continue;
+
                 // Duplicate kontrolü
                 var exists = await _context.Listings
                     .AnyAsync(l => l.SiteId == siteId && l.ExternalId == dto.ExternalId);
@@ -137,6 +142,7 @@ public class SiteService
                         Price = dto.Price,
                         City = dto.City,
                         Company = dto.Company,
+                        CreatedAtOnSite = dto.CreatedAtOnSite,
                         FirstSeenAt = DateTime.UtcNow,
                         LastSeenAt = DateTime.UtcNow
                     };
@@ -161,7 +167,8 @@ public class SiteService
         catch (Exception ex)
         {
             Console.WriteLine($"❌ Scraping hatası: {ex.Message}");
-            throw new Exception($"Scraping hatası: {ex.Message}", ex);
+            var detail = ex.InnerException != null ? $"{ex.Message} → {ex.InnerException.Message}" : ex.Message;
+            throw new Exception($"Scraping hatası: {detail}", ex);
         }
     }
 }
